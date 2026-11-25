@@ -1,18 +1,15 @@
-/* 1980s monochrome computer terminal dashboard */
-:root { color-scheme: dark; background: #050b07; }
+/* Cool Retro Term-inspired phosphor CRT presentation */
+:root { color-scheme: dark; background: #020503; }
 html, body {
   min-height: 100%;
   margin: 0;
-  background: #050b07 !important;
+  background: #020503 !important;
   color: #baff9d;
   font-family: "Courier New", Courier, monospace;
 }
 body {
-  background-image:
-    linear-gradient(rgba(120,255,130,.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(120,255,130,.025) 1px, transparent 1px),
-    repeating-linear-gradient(to bottom, rgba(128,255,139,.035) 0, rgba(128,255,139,.035) 1px, transparent 1px, transparent 4px) !important;
-  background-size: 32px 32px, 32px 32px, auto;
+  background:
+    radial-gradient(ellipse at center, #102016 0%, #050b07 58%, #010201 100%) !important;
 }
 #OpenSpeedTest-UI {
   display: block;
@@ -20,7 +17,11 @@ body {
   height: 100vh;
   min-height: 420px;
   visibility: visible !important;
-  filter: drop-shadow(0 0 14px rgba(80,255,112,.10));
+  border-radius: 20px;
+  overflow: hidden;
+  filter:
+    drop-shadow(0 0 5px rgba(145,255,135,.22))
+    drop-shadow(0 0 24px rgba(75,210,90,.12));
 }
 .Credits {
   color: #63856d !important;
@@ -33,6 +34,7 @@ body {
 .Credits a:hover { color: #ffbf69 !important; }
 .spinner > div { background-color: #80ff8b !important; }
 @media (max-width: 600px) {
+  #OpenSpeedTest-UI { border-radius: 14px; }
   #OpenSpeedTest-UI { min-height: 360px; }
   .Credits { font-size: 10px !important; }
 }
