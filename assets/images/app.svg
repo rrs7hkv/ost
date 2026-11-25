@@ -3,6 +3,11 @@
 	xmlns:xlink="http://www.w3.org/1999/xlink"
     class="openSpeedtestApp">
   <style type="text/css"><![CDATA[
+    .terminal-heading { fill:#baff9d; font: bold 10px "Courier New", monospace; letter-spacing:1.5px; }
+    .terminal-status { fill:#e8b96d; font: 8px "Courier New", monospace; letter-spacing:.6px; }
+    .terminal-section { fill:#8cba91; font: bold 7px "Courier New", monospace; letter-spacing:1px; }
+    .terminal-footer { fill:#8cba91; font: 7px "Courier New", monospace; letter-spacing:.5px; }
+
     .openSpeedtestApp { background: #07110d; color: #b8ff9c; }
     #logo path { fill: #b8ff9c !important; }
     .main-Gaugebg { stroke: #24412f !important; }
@@ -304,7 +309,22 @@
 		<a id="resultsData">
 			<svg class="Desktop" viewBox="0 0 586 346">
 				<title id="title1">HTML5 Network Performance Estimation Tool. by OpenSpeedTest™</title>
-				<g id="UI-Desk">
+				<g id="terminal-shell-desktop" aria-hidden="true">
+  <rect x="3" y="3" width="580" height="340" rx="2" fill="#07100b" stroke="#47744e" stroke-width="2"/>
+  <rect x="8" y="7" width="570" height="22" fill="#102619" stroke="#31583b" stroke-width="1"/>
+  <text x="17" y="22" class="terminal-heading">OPEN SPEED TERMINAL</text>
+  <text x="570" y="22" text-anchor="end" class="terminal-status">SYSTEM ONLINE  /  LAN DIAGNOSTICS</text>
+  <path d="M8 31H578" stroke="#80ff8b" stroke-width="1" opacity=".65"/>
+  <rect x="7" y="34" width="282" height="281" fill="#09150e" stroke="#31583b" stroke-width="1.5"/>
+  <rect x="296" y="34" width="283" height="281" fill="#09150e" stroke="#31583b" stroke-width="1.5"/>
+  <text x="17" y="48" class="terminal-section">01 / LINK INSTRUMENT</text>
+  <text x="306" y="48" class="terminal-section">02 / TRANSFER TELEMETRY</text>
+  <path d="M14 53H282 M303 53H572" stroke="#31583b" stroke-width="1"/>
+  <rect x="7" y="319" width="572" height="18" fill="#102619" stroke="#31583b" stroke-width="1"/>
+  <text x="16" y="332" class="terminal-footer">READY // PRESS RUN TO BEGIN NETWORK ANALYSIS</text>
+  <text x="570" y="332" text-anchor="end" class="terminal-footer">OST-254</text>
+</g>
+<g id="UI-Desk">
 					<use id="mainGaugebg-Desk" class="main-Gaugebg" xlink:href="#mainGaugebg" x="10.28" y="36.11" width="273.94" height="245.39"></use>
 					<use id="mainGaugeBlue-Desk" class="main-GaugeBlue" xlink:href="#mainGaugeBlue" x="10.28" y="36.11" width="273.94" height="245.39"></use>
 					<use id="mainGaugeWhite-Desk" class="main-GaugeWhite" xlink:href="#mainGaugeWhite" x="10.28" y="36.11" width="273.94" height="245.39"></use>
@@ -411,7 +431,13 @@
 			</svg>
 			<svg class="Mobile" viewBox="0 0 295.9 363.3">
 				<title id="title1">HTML5 Network Performance Estimation Tool. by OpenSpeedTest™</title>
-				<g id="UI-Mob">
+				<g id="terminal-shell-mobile" aria-hidden="true">
+  <rect x="2" y="2" width="291" height="359" fill="#07100b" stroke="#47744e" stroke-width="1.5"/>
+  <rect x="5" y="5" width="285" height="15" fill="#102619" stroke="#31583b" stroke-width="1"/>
+  <path d="M8 22H288" stroke="#80ff8b" stroke-width=".8" opacity=".7"/>
+  <rect x="2" y="294" width="291" height="67" fill="none" stroke="#47744e" stroke-width="1"/>
+</g>
+<g id="UI-Mob">
 					<use id="mainGaugebg-Mob" class="main-Gaugebg" xlink:href="#mainGaugebg" x="11.18" y="12" width="273.94" height="245.39"></use>
 					<use id="mainGaugeBlue-Mob" class="main-GaugeBlue" xlink:href="#mainGaugeBlue" x="11.18" y="12" width="273.94" height="245.39"></use>
 					<use id="mainGaugeWhite-Mob" class="main-GaugeWhite" xlink:href="#mainGaugeWhite" x="11.18" y="12" width="273.94" height="245.39"></use>
