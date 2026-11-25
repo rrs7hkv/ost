@@ -31,6 +31,20 @@
     #ipMob, #ipDesk { fill: #91c99b !important; font-family: "Courier New", monospace !important; }
     .ConnectError { fill: #ffbf69 !important; }
     .line, .line2 { fill: #80ff8b !important; stroke: #80ff8b !important; }
+  
+    /* Cool Retro Term-inspired CRT phosphor treatment */
+    .terminal-heading, .terminal-status, .terminal-section, .terminal-footer,
+    .oDoLive-Speed, .oDo-Meter, .rtextnum, .rtext, .rtextmbms {
+      filter: url(#crt-phosphor);
+    }
+    .Cards { fill:#07130b !important; stroke:#426d48 !important; }
+    .main-GaugeBlue { stroke:#a6ff9a !important; filter:url(#crt-phosphor); }
+    .main-GaugeWhite { stroke:#caffc5 !important; }
+    .terminal-heading { fill:#caffc5; }
+    .terminal-status { fill:#e0d49a; }
+    .terminal-section, .terminal-footer, .rtext { fill:#91bd91 !important; }
+    .startButton { fill:#102817 !important; stroke:#b5ff9e !important; }
+    .buttonTxt { fill:#d7ffd0 !important; }
   ]]></style>
 	<symbol id="logo" viewBox="0 0 262.79 50.38">
 		<a target="_blank" href="http://openspeedtest.com?ref=Self-Hosted-Intro&amp;run=5">
@@ -358,7 +372,28 @@
       <rect x="20" y="588" width="960" height="38" fill="#102217" stroke="#31583b" stroke-width="2"/>
       <text x="40" y="613" class="terminal-footer" style="font-size:13px">READY // PRESS RUN TO BEGIN NETWORK ANALYSIS</text>
       <text x="960" y="613" text-anchor="end" class="terminal-footer" style="font-size:13px">OST-254  /  1984 MODE</text>
-    </svg>
+      <rect x="8" y="8" width="984" height="634" rx="20" fill="url(#crt-scanlines)" opacity=".28" pointer-events="none"/>
+      <rect x="8" y="8" width="984" height="634" rx="20" fill="url(#crt-vignette)" opacity=".78" pointer-events="none"/>
+      <rect x="8" y="8" width="984" height="634" rx="20" fill="#baff9d" filter="url(#crt-grain)" opacity=".035" pointer-events="none"/>
+    
+    <pattern id="crt-scanlines" width="2" height="4" patternUnits="userSpaceOnUse">
+      <rect width="2" height="1" fill="#d7ffd0" opacity=".34"/>
+    </pattern>
+    <radialGradient id="crt-vignette" cx="50%" cy="48%" r="72%">
+      <stop offset="48%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="82%" stop-color="#000000" stop-opacity=".24"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity=".82"/>
+    </radialGradient>
+    <filter id="crt-phosphor" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.35" result="softGlow"/>
+      <feMerge><feMergeNode in="softGlow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="crt-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+
+</svg>
     <svg class="Mobile" viewBox="0 0 360 760" role="img" aria-label="OpenSpeedTest mobile terminal interface">
       <title id="title1">OpenSpeedTest mobile terminal interface</title>
       <rect x="3" y="3" width="354" height="754" fill="#050a07" stroke="#527d54" stroke-width="3"/>
@@ -400,6 +435,9 @@
       </g>
       <rect x="10" y="730" width="340" height="18" fill="#102217" stroke="#31583b"/>
       <text x="18" y="743" class="terminal-footer" style="font-size:9px">READY // OST-254</text>
+      <rect x="3" y="3" width="354" height="754" rx="18" fill="url(#crt-scanlines)" opacity=".28" pointer-events="none"/>
+      <rect x="3" y="3" width="354" height="754" rx="18" fill="url(#crt-vignette)" opacity=".78" pointer-events="none"/>
+      <rect x="3" y="3" width="354" height="754" rx="18" fill="#baff9d" filter="url(#crt-grain)" opacity=".035" pointer-events="none"/>
     </svg>
   </a>
 
