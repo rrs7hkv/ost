@@ -2,6 +2,31 @@
 	xmlns="http://www.w3.org/2000/svg"
 	xmlns:xlink="http://www.w3.org/1999/xlink"
     class="openSpeedtestApp">
+  <style type="text/css"><![CDATA[
+    .openSpeedtestApp { background: #07110d; color: #b8ff9c; }
+    #logo path { fill: #b8ff9c !important; }
+    .main-Gaugebg { stroke: #24412f !important; }
+    .main-GaugeBlue { stroke: #80ff8b !important; filter: drop-shadow(0 0 5px #54ff70); }
+    .main-GaugeWhite { stroke: #d6ffc9 !important; }
+    .oDo-Meter { fill: #7ea889 !important; font-family: "Courier New", monospace !important; }
+    .oDoLive-Speed { fill: #c5ffad !important; font-family: "Courier New", monospace !important; font-weight: 700 !important; }
+    .oDoLive-Status { fill: #ffbf69 !important; font-family: "Courier New", monospace !important; }
+    .Cards { fill: #101f17 !important; stroke: #31583b; stroke-width: 1.4px; }
+    .rtext { fill: #91c99b !important; font-family: "Courier New", monospace !important; letter-spacing: 1px; }
+    .rtextnum { fill: #c5ffad !important; font-family: "Courier New", monospace !important; font-weight: 700 !important; }
+    .rtextmbms { fill: #7ea889 !important; font-family: "Courier New", monospace !important; }
+    .jitter-Mob { fill: #7ea889 !important; font-family: "Courier New", monospace !important; }
+    .uiBg { fill: #31583b !important; }
+    .progressbg { stroke: #24412f !important; }
+    .intro-Progress, .progressElmstart { stroke: #ffbf69 !important; }
+    .startButton { fill: #183d25 !important; stroke: #80ff8b; stroke-width: 2px; }
+    .buttonTxt { fill: #c5ffad !important; font-family: "Courier New", monospace !important; font-weight: 700 !important; }
+    .Symbol, #upSymbolDesk, #downSymbolDesk, #upSymbolMob, #downSymbolMob { fill: #ffbf69 !important; }
+    .deskStart { stroke: #80ff8b !important; }
+    #ipMob, #ipDesk { fill: #91c99b !important; font-family: "Courier New", monospace !important; }
+    .ConnectError { fill: #ffbf69 !important; }
+    .line, .line2 { fill: #80ff8b !important; stroke: #80ff8b !important; }
+  ]]></style>
 	<symbol id="logo" viewBox="0 0 262.79 50.38">
 		<a target="_blank" href="http://openspeedtest.com?ref=Self-Hosted-Intro&amp;run=5">
 			<g>
