@@ -254,9 +254,7 @@
 			<title>Network Error</title>
 		</a>
 	</symbol>
-	<symbol class="Your-IP" viewBox="0 0 300 299.12">
-		<text id="YourIP" transform="translate(140 228) scale(.8 .8)">SpeedTest by OpenSpeedTest™️</text>
-	</symbol>
+	<symbol class="Your-IP" viewBox="0 0 300 299.12"><text id="YourIP" x="150" y="228" text-anchor="middle" fill="#91c99b" font-family="Courier New,monospace" font-size="12">LOCAL NODE</text></symbol>
 	<symbol id="light" viewBox="0 0 512 512">
 		<g>
 			<path
@@ -306,8 +304,8 @@
 		</symbol>
 
   <a id="resultsData">
-    <svg class="Desktop" viewBox="0 0 1000 650" role="img" aria-label="OpenSpeedTest retro terminal dashboard">
-      <title id="title1">OpenSpeedTest 1980s terminal interface</title>
+    <svg class="Desktop" viewBox="0 0 1000 650" role="img" aria-label="Retro terminal network diagnostics">
+      <title id="title1">1980s terminal interface</title>
       <rect x="8" y="8" width="984" height="634" rx="5" fill="#050a07" stroke="#527d54" stroke-width="4"/>
       <rect x="20" y="20" width="960" height="54" fill="#102217" stroke="#31583b" stroke-width="2"/>
       <text x="42" y="54" class="terminal-heading" style="font-size:22px;letter-spacing:3px">OPEN SPEED TERMINAL</text>
@@ -378,8 +376,8 @@
     </filter>
 
 </svg>
-    <svg class="Mobile" viewBox="0 0 360 760" role="img" aria-label="OpenSpeedTest mobile terminal interface">
-      <title id="title1">OpenSpeedTest mobile terminal interface</title>
+    <svg class="Mobile" viewBox="0 0 360 760" role="img" aria-label="Mobile terminal interface">
+      <title id="title1">Mobile terminal interface</title>
       <rect x="3" y="3" width="354" height="754" fill="#050a07" stroke="#527d54" stroke-width="3"/>
       <rect x="10" y="10" width="340" height="44" fill="#102217" stroke="#31583b"/>
       <text x="20" y="38" class="terminal-heading" style="font-size:15px;letter-spacing:1px">OPEN SPEED TERMINAL</text>
