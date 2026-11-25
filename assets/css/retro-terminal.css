@@ -1,20 +1,18 @@
-/* Retro terminal dashboard skin for OpenSpeedTest 2.5.4 */
-:root { color-scheme: dark; background: #07110d; }
+/* 1980s monochrome computer terminal dashboard */
+:root { color-scheme: dark; background: #050b07; }
 html, body {
   min-height: 100%;
   margin: 0;
-  background: #07110d !important;
-  color: #b8ff9c;
+  background: #050b07 !important;
+  color: #baff9d;
   font-family: "Courier New", Courier, monospace;
 }
 body {
-  background-image: repeating-linear-gradient(
-    to bottom,
-    rgba(128,255,139,.035) 0,
-    rgba(128,255,139,.035) 1px,
-    transparent 1px,
-    transparent 4px
-  ) !important;
+  background-image:
+    linear-gradient(rgba(120,255,130,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120,255,130,.025) 1px, transparent 1px),
+    repeating-linear-gradient(to bottom, rgba(128,255,139,.035) 0, rgba(128,255,139,.035) 1px, transparent 1px, transparent 4px) !important;
+  background-size: 32px 32px, 32px 32px, auto;
 }
 #OpenSpeedTest-UI {
   display: block;
@@ -22,7 +20,7 @@ body {
   height: 100vh;
   min-height: 420px;
   visibility: visible !important;
-  filter: drop-shadow(0 0 14px rgba(80,255,112,.08));
+  filter: drop-shadow(0 0 14px rgba(80,255,112,.10));
 }
 .Credits {
   color: #63856d !important;
