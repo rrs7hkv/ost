@@ -113,26 +113,20 @@
 			<title>OpenSpeedTest™️</title>
 		</a>
 	</symbol>
-	<symbol id="mainGaugebg" viewBox="0 0 295.93 270.18">
-		<path fill="none" d="M64.32,256.41a137,137,0,1,1,192.09-24.8l-.07.09a134.45,134.45,0,0,1-24.71,24.71" />
-	</symbol>
-	<symbol id="mainGaugeBlue" viewBox="0 0 295.93 270.18">
-		<path fill="none" d="M64.32,256.41a137,137,0,1,1,192.09-24.8l-.07.09a134.45,134.45,0,0,1-24.71,24.71" />
-	</symbol>
-	<symbol id="mainGaugeWhite" viewBox="0 0 295.93 270.18">
-		<path fill="none" d="M64.32,256.41a137,137,0,1,1,192.09-24.8l-.07.09a134.45,134.45,0,0,1-24.71,24.71" />
-	</symbol>
+	<symbol id="mainGaugebg" viewBox="0 0 295.93 270.18"><path pathLength="681" fill="none" d="M35 220H260"/></symbol>
+	<symbol id="mainGaugeBlue" viewBox="0 0 295.93 270.18"><path pathLength="681" fill="none" d="M35 220H260"/></symbol>
+	<symbol id="mainGaugeWhite" viewBox="0 0 295.93 270.18"><path pathLength="681" fill="none" d="M35 220H260"/></symbol>
 	<symbol id="oDoMeter" viewBox="0 0 295.93 270.18">
-		<text transform="translate(76.34 264.28) scale(0.9 1)">0</text>
-		<text transform="translate(23.81 164.6) scale(0.9 1)">.5</text>
-		<text transform="translate(50.01 80.11) scale(0.9 1)">1</text>
-		<text transform="translate(140.58 36.04) scale(0.9 1)">10</text>
-		<text transform="translate(220.43 79.11) scale(0.9 1)">100</text>
-		<text transform="translate(246.71 164.6) scale(0.9 1)">500</text>
-		<text id="oDoTopSpeed" class="oDoTop-Speed" transform="translate(220.71 265.99) scale(0.9 1)">1000+</text>
-		<text id="oDoLiveSpeed" class="oDoLive-Speed" transform="translate(150 150) scale(1 1)">...</text>
-		<text id="oDoLiveStatus" class="oDoLive-Status" transform="translate(151 170) scale(1 1)"></text>
-	</symbol>
+  <text x="38" y="190" class="oDo-Meter" style="font-size:10px">LINK RATE</text>
+  <text id="oDoTopSpeed" x="258" y="190" text-anchor="end" class="oDoTop-Speed" style="font-size:10px">MAX</text>
+  <text id="oDoLiveSpeed" x="148" y="145" class="oDoLive-Speed">...</text>
+  <text id="oDoLiveStatus" x="148" y="166" class="oDoLive-Status"></text>
+  <path d="M35 220H260" fill="none" stroke="#31583b" stroke-width="2"/>
+  <path d="M35 228H260 M35 236H260" fill="none" stroke="#173321" stroke-width="1"/>
+  <g fill="#8cba91" font-family="Courier New,monospace" font-size="8">
+    <text x="35" y="250">0</text><text x="260" y="250" text-anchor="end">MAX</text>
+  </g>
+</symbol>
 	<symbol id="progressBar" viewBox="0 0 293.53 18.38">
 		<defs>
 			<symbol id="personLeft" class="uiBg" viewBox="0 0 33.46 30.9">
@@ -237,18 +231,8 @@
 		<text id="JitterResultMon" x="17" y="33.46" class="jitter-Mob">--</text>
 		<text id="JitterResultms" x="36" y="33.46" class="rtextmbms">ms</text>
 	</symbol>
-	<symbol id="settings" viewBox="0 0 100 125">
-		<rect fill="transparent" x="0" y="25" width="100" height="50" />
-		<path d="M36.43,29.64,9.29,50,36.43,70.36v6.78L2.5,56.79V43.21L36.43,22.86Z" />
-		<path d="M63.57,70.36,90.71,50,63.57,29.64V22.86L97.5,43.21V56.79L63.57,77.14Z" />
-		<circle cx="29.64" cy="50" r="6.79" />
-		<circle cx="50" cy="50" r="6.79" />
-		<circle cx="70.36" cy="50" r="6.79" />
-	</symbol>
-	<symbol id="playButton" style="fill: #eaeaea" viewBox="0 0 191.255 191.255">
-		<rect width="180" height="90" rx="10" ry="10" class="startButton" />
-		<text class="buttonTxt" x="90" y="60">Start</text>
-	</symbol>
+	<symbol id="settings" viewBox="0 0 100 125"><rect x="7" y="35" width="86" height="48" fill="#0b1b10" stroke="#8cba91" stroke-width="2"/><text x="50" y="65" text-anchor="middle" fill="#baff9d" font-family="Courier New,monospace" font-size="13">SETUP</text></symbol>
+	<symbol id="playButton" viewBox="0 0 191.255 191.255"><rect width="180" height="90" rx="2" ry="2" class="startButton"/><path d="M12 14H168V76H12Z" fill="none" stroke="#8cba91" stroke-width="1"/><text class="buttonTxt" x="90" y="57" style="font-size:28px">&gt; RUN</text></symbol>
 	<symbol id="introProgress" viewBox="0 0 409.31 10.48">
 		<line x1="5" y1="5" x2="405" y2="5"></line>
 	</symbol>
