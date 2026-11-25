@@ -329,7 +329,6 @@
         <use id="upSymbolDesk" xlink:href="#upSymbol" x="267" y="318" width="32" height="42" class="Desktop"/>
         <use id="ConnectErrorDesk" xlink:href="#ConnectError" x="267" y="318" width="32" height="42" class="ConnectError"/>
         <use id="progressStatus-Desk" xlink:href="#introProgress" x="66" y="505" width="330" height="18" class="intro-Progress"/>
-        <use id="ipDesk" class="Desktop" xlink:href="#Your-IP" x="55" y="530" width="350" height="30"/>
         <rect x="490" y="160" width="466" height="156" fill="#0b1b10" stroke="#31583b" stroke-width="2"/>
         <text x="510" y="190" class="terminal-section" style="font-size:14px">DOWNLOAD  /  RECEIVE</text>
         <use xlink:href="#downSymbol" x="510" y="208" width="22" height="28" class="Symbol"/>
@@ -389,9 +388,7 @@
         <rect x="10" y="658" width="160" height="60" fill="#0b1b10" stroke="#31583b"/>
         <rect x="180" y="658" width="170" height="60" fill="#0b1b10" stroke="#31583b"/>
         <text x="20" y="677" class="terminal-section" style="font-size:10px">PING</text>
-        <use id="pingMobres" xlink:href="#jitterMob" x="18" y="680" width="145" height="40"/>
-        <text x="190" y="677" class="terminal-section" style="font-size:10px">JITTER</text>
-        <use id="JitterResultMon" xlink:href="#jitterMob" x="190" y="680" width="145" height="40"/>
+        <use xlink:href="#jitterMob" x="18" y="680" width="320" height="40"/>
         <use id="ipMob" class="Mobile" xlink:href="#Your-IP" x="18" y="724" width="320" height="25"/>
       </g>
       <g id="intro-Mob">
