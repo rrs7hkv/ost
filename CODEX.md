@@ -2,4 +2,8 @@
 
 This repository includes contributions created with **OpenAI ChatGPT Codex**.
 
-Codex is an AI coding agent that can help inspect, modify, and maintain this project. This file records its involvement for project documentation; it does not establish a separate GitHub commit identity or change GitHub's contributor attribution.
+Codex is an AI coding agent that can help inspect, modify, and maintain this project.
+
+The commit adding this update includes a GitHub-recognized Codex co-author trailer:
+
+`Co-authored-by: Codex <codex@openai.com>`
